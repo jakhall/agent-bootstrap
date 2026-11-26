@@ -17,6 +17,9 @@ Update it only with `powershell -NoProfile -File "$HOME\.claude\agent-bootstrap-
   (key = the repo's full path with every non-alphanumeric character replaced by `-`, e.g.
   `C--Users-me-src-my-app`), and add its line to that folder's `MEMORY.md`, even when the
   session runs elsewhere. Keep `~/.claude` memory for cross-repo preferences and tools.
+- Read a repo's memory on entry: when work moves into a repo other than the session's cwd,
+  read that repo's `~/.claude/projects/<key>/memory/MEMORY.md` before running its tests,
+  Docker or deploy steps. Only the cwd's memory loads automatically.
 - Keep a memory file under ~3 KB. Put long designs and history in the repo's task note or
   `discovery.md`, and point to it from the memory.
 
