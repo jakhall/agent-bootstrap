@@ -66,4 +66,4 @@ A prohibition pulls the banned behaviour into context. State what to do ("write 
 - Credit adapted upstream text: the pinned commit in the NOTICE file and a provenance line at the end of the skill.
 
 ---
-Adapted from mattpocock/skills `writing-for-agents` and `SKILL-MECHANICS.md` (MIT, `49dd158`). See `.agents/NOTICE.md`.
+Adapted from mattpocock/skills `writing-for-agents` and `SKILL-MECHANICS.md` (MIT, `9169c92`). See `.agents/NOTICE.md`.

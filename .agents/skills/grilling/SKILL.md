@@ -9,7 +9,7 @@ Interview the user until you share an understanding of the plan. Map it as a **d
 
 ## Instructions
 
-1. **Facts are your job; decisions are the user's.** Look up anything the environment can answer (code, config, logs, docs, history) instead of asking. When you can spawn subagents, send slow lookups to one and keep asking the rest meanwhile: only the questions downstream of a running lookup wait for it.
+1. **Facts are your job; decisions are the user's.** Look up anything the environment can answer (code, config, logs, docs, history) instead of asking. When you can spawn subagents, send slow lookups to one with a fresh context, and ask the round once the facts it depends on are in, so questions do not change or arrive in extra batches.
 2. **Overarching decisions first**: what the work promises, who owns it, the strategy, scale, policies, and how success is measured, before detailed design choices. When an overarching answer changes, mark earlier detailed answers as provisional.
 3. **Ask the whole frontier each round**: every open decision whose prerequisites are settled. A question that depends on another question still open in the same round belongs to a later round.
 4. **Explain every question plainly**:
@@ -31,4 +31,4 @@ Interview the user until you share an understanding of the plan. Map it as a **d
 **Done when** the frontier is empty (every branch visited, nothing silently assumed) and the user confirms the shared understanding. A settled plan is not permission to implement: summarise the decisions and ask what to do next unless the user already asked for implementation.
 
 ---
-Adapted from mattpocock/skills `grilling` (MIT, `49dd158`). See `.agents/NOTICE.md`.
+Adapted from mattpocock/skills `grilling` (MIT, `9169c92`). See `.agents/NOTICE.md`.

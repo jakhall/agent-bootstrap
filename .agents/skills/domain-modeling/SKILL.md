@@ -39,6 +39,7 @@ _Avoid_: <synonyms not to use>
 ```
 
 - Be opinionated: pick one word and list the others under _Avoid_.
+- When a definition mentions another glossary term, bold it (`**Order**`) and let the sentence say how the two relate.
 - Only this project's own concepts; general programming terms stay out.
 - No implementation detail: the glossary is not a spec, a plan, or a scratch pad.
 - Group terms under subheadings once natural clusters appear.
@@ -55,7 +56,9 @@ Name it `NNNN-<slug>.md`, numbered after the highest existing record:
 <One to three sentences: the context, what was decided, and why.>
 ```
 
-Add `Status`, `Considered options`, or `Consequences` only when they add real value. Explicit "no"s and rejected alternatives are worth recording when someone would otherwise suggest them again.
+Add `Considered options` or `Consequences` only when they add real value. Explicit "no"s and rejected alternatives are worth recording when someone would otherwise suggest them again.
+
+The code is the source of truth for what the app does; a record adds why. When the code moves on from a decision, write a new record for the new one, list the dropped approach under its `Considered options` with why it was dropped, and delete the old record (git keeps it). Delete any record that no longer meets the bar above.
 
 ---
-Adapted from mattpocock/skills `domain-modeling`, `GLOSSARY-FORMAT.md`, and `ADR-FORMAT.md` (MIT, `49dd158`). See `.agents/NOTICE.md`.
+Adapted from mattpocock/skills `domain-modeling`, `GLOSSARY-FORMAT.md`, and `ADR-FORMAT.md` (MIT, `9169c92`). See `.agents/NOTICE.md`.

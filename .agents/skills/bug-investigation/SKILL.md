@@ -93,4 +93,4 @@ With a correct seam:
 - [ ] Durable failure modes, debugging entrypoints, commands, or repo gotchas are added to `.agents/project/discovery.md`
 
 ---
-Adapted from mattpocock/skills `diagnosing-bugs` (MIT, `49dd158`) and dietrichgebert/ponytail (MIT, `01cbf81`). See `.agents/NOTICE.md`.
+Adapted from mattpocock/skills `diagnosing-bugs` (MIT, `9169c92`) and dietrichgebert/ponytail (MIT, `01cbf81`). See `.agents/NOTICE.md`.

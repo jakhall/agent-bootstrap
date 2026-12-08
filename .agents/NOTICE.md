@@ -5,7 +5,7 @@ Some skills in `.agents/skills/` are adapted from third-party MIT-licensed sourc
 ## mattpocock/skills
 
 - Source: https://github.com/mattpocock/skills
-- Pinned commit: `49dd158d1076134a641b33efb035946536778336` (2026-10-09)
+- Pinned commit: `9169c92c5e536f285f006f878095963b4afc675e` (2026-12-08)
 - Adapted into: `bug-investigation` ← `diagnosing-bugs`; `test-strategy` ← `tdd`; `code-review` ← `code-review`; `grilling` ← `grilling`; `writing-for-agents` ← `writing-for-agents` + `SKILL-MECHANICS.md`; `domain-modeling` ← `domain-modeling` + `GLOSSARY-FORMAT.md` + `ADR-FORMAT.md`; `task-tracking` handoff step ← `handoff` + `ask-matt/PHASE-BOUNDARIES.md` + `triage/AGENT-BRIEF.md`
 
 ```

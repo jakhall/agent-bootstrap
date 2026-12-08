@@ -7,8 +7,8 @@
       "repo": "mattpocock/skills",
       "license": "MIT",
       "license_file": ".agents/NOTICE.md",
-      "pin": "49dd158d1076134a641b33efb035946536778336",
-      "pin_date": "2026-10-09",
+      "pin": "9169c92c5e536f285f006f878095963b4afc675e",
+      "pin_date": "2026-12-08",
       "skill_glob": "skills/*/*/SKILL.md",
       "changelog_glob": ".changeset/*.md",
       "mappings": [

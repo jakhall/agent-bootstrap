@@ -43,4 +43,4 @@ Patterns to flag, in your own tests and in review:
 - **Horizontal slicing**: all tests first, then all code. It tests imagined shape rather than real behaviour and locks in test structure before the design is understood.
 
 ---
-Adapted from mattpocock/skills `tdd` (MIT, `49dd158`). See `.agents/NOTICE.md`.
+Adapted from mattpocock/skills `tdd` (MIT, `9169c92`). See `.agents/NOTICE.md`.

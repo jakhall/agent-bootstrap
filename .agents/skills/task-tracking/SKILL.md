@@ -44,6 +44,7 @@ Do not use when:
 
 9. Work that finishes inside one session skips the file.
 10. When work moves to a fresh session, card, subagent, colleague, another repo, or another agent, first pick the move: **continue** when the next phase needs this conversation verbatim and there is room; **/clear** when nothing here matters next; a **subagent** for a tightly scoped task that can run unattended; **/compact** otherwise; a **handoff** only when the work travels. For a handoff, fill the note's `Handoff` section (or, with no task note, a brief in the OS temp directory) so a reader with no context can continue:
+    - The date and time it was written, and a warning that every claim was true then but may have moved on: the reader checks branches, PRs and issues before acting on them.
     - Goal, state (branch, commits, PRs and issues by link), and decisions with a one-line why, provisional ones marked.
     - References by path or URL; point at specs, plans, ADRs, and diffs instead of copying them.
     - Must-do steps naming every skill the next session must run, as actions it cannot miss: `load the ab-<name> skill`, or for a toolbox skill `Read <toolbox plugin folder>/skills/tb-<name>/SKILL.md and follow it on <target>`.
@@ -52,4 +53,4 @@ Do not use when:
     When you start the next session or subagent yourself, put the must-do steps in its first prompt, and confirm it ran them.
 
 ---
-Handoff step adapted from mattpocock/skills `handoff`, `ask-matt/PHASE-BOUNDARIES.md`, and `triage/AGENT-BRIEF.md` (MIT, `49dd158`). See `.agents/NOTICE.md`.
+Handoff step adapted from mattpocock/skills `handoff`, `ask-matt/PHASE-BOUNDARIES.md`, and `triage/AGENT-BRIEF.md` (MIT, `9169c92`). See `.agents/NOTICE.md`.

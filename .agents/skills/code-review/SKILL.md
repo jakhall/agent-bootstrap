@@ -13,7 +13,7 @@ Read as needed:
 
 ## Instructions
 
-1. Pin what is under review: the diff against a fixed point (branch, commit, merge-base) or the files the user named. Confirm the ref resolves and the diff is non-empty before reviewing.
+1. Pin what is under review: the diff against a fixed point (branch, commit, merge-base), including uncommitted changes and new untracked files (`git ls-files --others --exclude-standard`), or the files the user named. Confirm the ref resolves and the diff is non-empty before reviewing.
 2. Find the originating spec: issue references in commit messages or the PR body (read the issue body and its comments), `.agents/project/specs/`, or a path the user gave. Add the decisions the user made since, as recorded in the task note, ADRs, or the issue thread: a recorded decision overrides the issue text, so a deviation it covers is noted as "by decision", not reported as a finding. A deviation that only the PR body explains is disclosed, not decided; report it, tagged "disclosed". When no spec exists, say so and skip the spec checks.
 3. Find the repo's documented standards: `CLAUDE.md`, `AGENTS.md`, `CONTRIBUTING.md`, `CODING_STANDARDS.md`, agent or lint docs, and the local rules in `.agents/project/discovery.md`. Leave whatever tooling already enforces to the tooling.
 4. Prioritize findings over summary.
@@ -27,4 +27,4 @@ Read as needed:
 10. If no material findings are present, say so briefly and note any remaining test or observability risk.
 
 ---
-Spec and standards checks adapted from mattpocock/skills `code-review` (MIT, `49dd158`). See `.agents/NOTICE.md`.
+Spec and standards checks adapted from mattpocock/skills `code-review` (MIT, `9169c92`). See `.agents/NOTICE.md`.
