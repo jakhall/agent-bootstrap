@@ -35,7 +35,7 @@ SOFTWARE.
 ## dietrichgebert/ponytail
 
 - Source: https://github.com/dietrichgebert/ponytail
-- Pinned commit: `01cbf815429e89dcf37b7d2d2a8b593e886fcae1` (2026-10-08)
+- Pinned commit: `ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10` (2026-11-22)
 - Adapted into: `bug-investigation` (grep every caller before touching a shared function; fix it once)
 
 ```

@@ -28,8 +28,8 @@
       "repo": "dietrichgebert/ponytail",
       "license": "MIT",
       "license_file": ".agents/NOTICE.md",
-      "pin": "01cbf815429e89dcf37b7d2d2a8b593e886fcae1",
-      "pin_date": "2026-10-08",
+      "pin": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
+      "pin_date": "2026-11-22",
       "skill_glob": "skills/*/SKILL.md",
       "mappings": [
         {"mode": "compacted", "upstream": ["skills/ponytail/"], "local": [".agents/skills/bug-investigation/SKILL.md"]}
