@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "about": "Upstream provenance for agent-bootstrap; paths are relative to the repo root. Same format as agent-toolbox's sources.json, read by its tools/upstream-drift.py.",
+  "sources": [
+    {
+      "id": "mattpocock-skills",
+      "repo": "mattpocock/skills",
+      "license": "MIT",
+      "license_file": ".agents/NOTICE.md",
+      "pin": "49dd158d1076134a641b33efb035946536778336",
+      "pin_date": "2026-10-09",
+      "skill_glob": "skills/*/*/SKILL.md",
+      "changelog_glob": ".changeset/*.md",
+      "mappings": [
+        {"mode": "compacted", "upstream": ["skills/engineering/diagnosing-bugs/"], "local": [".agents/skills/bug-investigation/SKILL.md"]},
+        {"mode": "compacted", "upstream": ["skills/engineering/tdd/"], "local": [".agents/skills/test-strategy/SKILL.md"]},
+        {"mode": "compacted", "upstream": ["skills/engineering/code-review/"], "local": [".agents/skills/code-review/SKILL.md"]},
+        {"mode": "compacted", "upstream": ["skills/productivity/grilling/"], "local": [".agents/skills/grilling/SKILL.md"]},
+        {"mode": "compacted", "upstream": ["skills/productivity/writing-for-agents/"], "local": [".agents/skills/writing-for-agents/SKILL.md"]},
+        {"mode": "compacted", "upstream": ["skills/engineering/domain-modeling/"], "local": [".agents/skills/domain-modeling/SKILL.md"]},
+        {"mode": "compacted", "upstream": ["skills/productivity/handoff/", "skills/engineering/ask-matt/PHASE-BOUNDARIES.md", "skills/engineering/triage/AGENT-BRIEF.md"], "local": [".agents/skills/task-tracking/SKILL.md"]}
+      ],
+      "excluded": [],
+      "pin_records": [".agents/NOTICE.md", ".agents/skills/bug-investigation/SKILL.md", ".agents/skills/test-strategy/SKILL.md", ".agents/skills/code-review/SKILL.md", ".agents/skills/grilling/SKILL.md", ".agents/skills/writing-for-agents/SKILL.md", ".agents/skills/domain-modeling/SKILL.md", ".agents/skills/task-tracking/SKILL.md"]
+    },
+    {
+      "id": "ponytail",
+      "repo": "dietrichgebert/ponytail",
+      "license": "MIT",
+      "license_file": ".agents/NOTICE.md",
+      "pin": "01cbf815429e89dcf37b7d2d2a8b593e886fcae1",
+      "pin_date": "2026-10-08",
+      "skill_glob": "skills/*/SKILL.md",
+      "mappings": [
+        {"mode": "compacted", "upstream": ["skills/ponytail/"], "local": [".agents/skills/bug-investigation/SKILL.md"]}
+      ],
+      "excluded": [],
+      "pin_records": [".agents/NOTICE.md", ".agents/skills/bug-investigation/SKILL.md"]
+    }
+  ]
+}
